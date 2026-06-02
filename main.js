@@ -7,7 +7,7 @@ console.log(greet(name));
 // Array Methods - Хамгийн чухал 
 const users = [
     {name: 'Dorj', age: 22},
-    {name: 'Bold', age: 24},
+    {name: 'Bold', age: 27},
     {name: 'Orgil', age: 26},
 ]
 
